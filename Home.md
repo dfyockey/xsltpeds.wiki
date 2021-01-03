@@ -10,5 +10,5 @@ Please note:
 * The blueprint may be changed as development intentions change.
 * The blueprint specifications, like the pirate code, are more what you'd call "guidelines" than actual rules. :)
 
-![Xsltpeds Project Blueprint](img/Xsltpeds_cpp7.png)
+[[/images/Xsltpeds_cpp7.png|Xsltpeds Project Blueprint]]
 
